@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1077045248981",
+    "project_id": "phonepulse-2cb40",
+    "storage_bucket": "phonepulse-2cb40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077045248981:android:493040f2e8f0a47638735c",
+        "android_client_info": {
+          "package_name": "com.phoneapp.phonepulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDACIlzv0Yxcm-2B3IN_EsPzLWqTEH0Jr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
